@@ -1,0 +1,10 @@
+{
+  "id": "com.mymovi.nuvio.netmirror",
+  "name": "NetMirror - My Movi",
+  "version": 1,
+  "description": "Stream directly from NetMirror (net22.cc / net52.cc)",
+  "icon": "https://raw.githubusercontent.com/stremio/stremio-logos/master/stremio-logo-white.png",
+  "lang": "hi",
+  "type": "movies",
+  "baseUrl": "https://net22.cc"
+}
